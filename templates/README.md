@@ -82,6 +82,23 @@ Import marketing leads with:
 
 ---
 
+### 6. XLSX importer (Hücre + react-data-grid)
+**Folder**: `xlsx-importer/`
+
+Standalone wizard stub for **your own app** (not `@importcsv/react`):
+- Hücre reads `.xlsx` and sheet names
+- Auto-map with samples, required fields, 1:1 collisions
+- react-data-grid to fix Zod cell errors
+- Batched POST to your database API
+
+```bash
+npm install hucre zod react-data-grid
+```
+
+See `xlsx-importer/README.md`. Swap `schema.ts` for your table.
+
+---
+
 ## 🚀 Quick Start
 
 ### 1. Choose a Template
